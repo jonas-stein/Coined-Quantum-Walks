@@ -1,0 +1,145 @@
+{
+  "benchmarks": [
+    "bench.py",
+    "mesh.py",
+    "components.py",
+    "paper_tables.py",
+    "circuits.csv",
+    "mesh.csv",
+    "components.csv",
+    "requirements.txt"
+  ],
+  "files": {
+    "Balance.lean": "c4bb4d3855313f0abf909fbac11fb4184ed51fb73c39bb824df92d5592f6d22f",
+    "Blocks.lean": "fa3aa0a2d6bf512c41569859ea24a5cee54829622ef552230c629a164cafb47c",
+    "BridgeWalk.lean": "8469b2fd05bf8607f6e7e87bb8cd56d0b3a8182867ed5b1c44300ae77ae36933",
+    "Budget.lean": "8ecf9b0adfc1e94ff0749322bd14b53348cf8a36eef18469434c6349fa4b6526",
+    "Combined.lean": "5117b40c751ad99af149620662b495b3ee167600fabc80e26e75e05a195bcd3b",
+    "Crossover.lean": "96b80a43d216768633fe69bb13832786c616d904d607addfc8c7728853e251bd",
+    "Dependencies.zip": "e604e04b8d697ce8f153b64be4e79d5003e185dd943f1e7469e096ffa715cd67",
+    "EndToEnd.lean": "54be1c8df2834c1d21f21ccd486dff6dd86c95247ec19349f64ed62b32738a17",
+    "Entropy.lean": "18d5746e85521b00edf7aacc46d24cfd4dbc04d7e70453c5a619d6cf62b4f19b",
+    "Experiments.zip": "c754ffe80c49ab848029d42b02110eedc8f424e099de82b5cb9dc217ccbc3a32",
+    "Filter.lean": "fb643c1c723e28ef4f0c848999acf8c3dc27a7950661eb4397e919605690545c",
+    "Full.lean": "edddd8470ae8d5cfcbcc5321e060815710092a59561823d701285686da4d1fa5",
+    "GraphResult.lean": "6738bbcc403e1111809a531a83c22d5a3535679257c2443d15a33126fe7f7771",
+    "Horizon.lean": "35efa42dd03fb6032b72221ea18da4d80219c4e1178aa2df54611bef3f37324a",
+    "Interactions.lean": "c513128c49419d4da865679fb79484be897ce6a334c577fc81cf15265b6e89c1",
+    "ParamEntropy.lean": "1bcced0dbf1cb72eb55bd9f8f446ce0cedebb0fcf7feaa901b26bdc101a22faa",
+    "ParamRepeated.lean": "848b9a81a752f05763de69659e091117e8528262adb48e72e69d0101a89e0505",
+    "ParamWorst.lean": "ba82c6f33cd4e713680ac0925cbab1475ea705c80dde4ef291dcde4da2d38c25",
+    "PhysicalLower.lean": "cad80faf2cec57095669db9c983bbf3e6918a829fb70a3ce5212dd92a947a704",
+    "Power.lean": "6148656eea3c9420e12063c2391b5a5162ba8a31967f8635ac296ddc8e6e3dd7",
+    "Preparation.lean": "db1832e52f22f3aa64844d8e79c25f650d608e477ac432a26c95e38469be3b20",
+    "PreparationBound.lean": "baf0d43acba0533bc151b56bfbda8454827c3d56ec5a2b85a28c65330ac16989",
+    "README.md": "ed0b8b6e55380414dbd28b9cd02f4acc699c024ce62585e76ddaa051b09ef042",
+    "ShiftSupport.lean": "be668f5cab8b84a91ac3f920d30f7105fc791b4b836b396487a35cbd9db1fee4",
+    "ShortPhase.lean": "b9ccdd45e3031d6b86e713ffe313dfdbc11ba69f31e5d8106ce14885eae025ae",
+    "Star.lean": "8b8752fa64f64bad43fb4687ffc1dd94b3ffd30bc727d67a9649f31799fe5dcc",
+    "StarSavings.lean": "28a9f7004966ec0d38f71c8b9a79bdbe8a7a87754a474d27ca1078b59b788bd5",
+    "SupportUpper.lean": "06e0a4a6e3d2c99a9887b68073038c155f0edaadda80c7fbbbe8d1ecf4ff5ccd",
+    "Threshold.lean": "ae7aae60b3e785697b7ec33defa034dbca6845b087bee6660d24222191e8f2e2",
+    "Tight.lean": "310d7db4864fa49fd91a46efc347a24490158cc0bfad6b91350cd47d3573c136",
+    "TimedComplete.lean": "d21f3e12ea6a4069b53ba556fccc329809b47a9451f2b2e419281eaa36f0e1fd",
+    "TreeCompileMidpoint.lean": "7777a34462a0160b461d823637ff3901d5cc8fb68727b47014bf757a1867e797",
+    "bench.py": "30185e9d8c8f4e38773ebd15380a4bbc8a511c1ed3f2c6a63d067021f6c7ad78",
+    "certificates.json": "b99e76a1c8f85810cc99d6634cb69e3f791478944d88e2f9cc39eeca2b13d9d1",
+    "circuits.csv": "82a1ec69da3aa82a860d7423d7d8b7debb0ce504181d4e8a46d32d12f2f7d0df",
+    "components.csv": "d5847406b990665ee09c55abbc25bc39846d4ea760e0bece48ea8f8d510ffcee",
+    "components.py": "e25b666092644de7f22b0aa8963b3145b5e301e05de80306657cbd9a8180e540",
+    "mesh.csv": "ac7f2ea4ef3cb05502dd3d743eb1833ebbc555fab42f7cdbf4dc89d1ef05913c",
+    "mesh.py": "9704fac3f8ad2c1e6be9ad5f0ab3a33d15807801d5956dc88788be16d7a9b9a5",
+    "paper_tables.py": "e57ae13911170250e8f3571084760839be3b6ef21ef69e6028721d63d51b928b",
+    "reproduce.py": "ccf6f7bd52a34694481725f37bdfa725a07ffe535a71842741c06870e70c300f",
+    "requirements.txt": "e5698b55553133cbcdbcb05c5b953f60c8246df0b65930d95e8ea77112e09e52"
+  },
+  "numerics": {
+    "application.tex": "8e346b9f6f0b91a7e424582487b67e1774ff55f941e02e1d3016932126e38b9e",
+    "figures/cycle.tex": "a16b093fa02437fca7e91028022b7f35c7419425325f67b3979655be3cdb0667",
+    "figures/degree.tex": "df34f6e3018325d66f04c2f7efae279d0b1e977d326101cf40aa7d3f3eed4c85",
+    "figures/interference.tex": "d9d4511ab172896012399b1cca14e254ccb8e69ab3d8ba1fb8e42e17acf704d7",
+    "figures/phase-figure.tex": "a8125bc154495b68215021181edc82f5df341787f491edc56d79a8ba15e8de36",
+    "hardware.tex": "cae1ba29b38586c5359227e1b7183469ded7c982ec80bcff79d993f415e92530",
+    "measurements.tex": "55a4d1ba71ad972aef21c6ad919a2b8b1df274fc0bb3ae2d4032ff947da5cfd8",
+    "methods.tex": "2b12ebd1180a04b8888b06628edc450d8b0af20fd3d60c12cd5a5c7984d44a28",
+    "numerics.tex": "eb28f360760d2e9157521351ff90886a97fff65a4f5e7609c2f690aa9ce5a916"
+  },
+  "statements": {
+    "cor:bias": {
+      "links": [
+        "bias",
+        "biasHi"
+      ],
+      "sha256": "ea004eea78626d2493e507b488bc4326ee557e2f24e36f1d5a872773746bd775"
+    },
+    "lem:balance": {
+      "links": [
+        "balance"
+      ],
+      "sha256": "194bc2a1ef1a09907a85dc4c5eb8a7bf2e211264b97a9319c7e031974dc4b515"
+    },
+    "lem:pair": {
+      "links": [
+        "pair"
+      ],
+      "sha256": "19dd1fdaea1497af66a3d4c6bd59ad81a45cbc221202eb3cb849b5c474ca73be"
+    },
+    "lem:row": {
+      "links": [
+        "cone"
+      ],
+      "sha256": "e665b600f8cdf3245563bb72e253246282d1e96d69c147bfd893ea1901bf558f"
+    },
+    "prop:exact": {
+      "links": [
+        "mid",
+        "exact"
+      ],
+      "sha256": "4fe4d5b952981b446f9df5caec39bfaca989b7ef57ce8e59b0a770c77b492af7"
+    },
+    "prop:separation": {
+      "links": [
+        "prep",
+        "full"
+      ],
+      "sha256": "54508c8099a17157127c9174de31c7e03a0c3bc85d3593ac4b1796a90a396b75"
+    },
+    "th:main": {
+      "links": [
+        "singleHi",
+        "singleLo",
+        "singleEx"
+      ],
+      "sha256": "8fee239bc487d73745eaade8be536047cfb876660724d150fb6ee03a845faf93"
+    },
+    "thm:program": {
+      "links": [
+        "progLo",
+        "progHi"
+      ],
+      "sha256": "c26d57d5981e47194805385f24ca84bdfdbc24d41886019860513692da401c89"
+    },
+    "thm:space": {
+      "links": [
+        "space",
+        "rate"
+      ],
+      "sha256": "bc840a8b7a4126b8c7af8afc5d2f8b232f701313d23c2b8f4021ece401378a1a"
+    },
+    "thm:step": {
+      "links": [
+        "stepLo",
+        "stepHi"
+      ],
+      "sha256": "c174ef130ea5c12b89622b9bbf5b0fb97bc391d6e33c969414a60672d581a761"
+    },
+    "thm:time": {
+      "links": [
+        "timeLo",
+        "timeHi",
+        "trade"
+      ],
+      "sha256": "58a2cb293004fd8ab257893560fd02519528d74e6073b30ea25e70d28add156d"
+    }
+  }
+}

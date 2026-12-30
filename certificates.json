@@ -1,0 +1,261 @@
+{
+  "cone": {
+    "path": "Lean/WalkReview/ShiftSupport.lean",
+    "source": "ShiftSupport.lean",
+    "decl": "arc_final_lower_with_wire",
+    "line": 70,
+    "sha256": "be668f5cab8b84a91ac3f920d30f7105fc791b4b836b396487a35cbd9db1fee4"
+  },
+  "stepLo": {
+    "path": "Lean/WalkReview/ShiftSupport.lean",
+    "source": "ShiftSupport.lean",
+    "decl": "shifted_support_lower",
+    "line": 149,
+    "sha256": "be668f5cab8b84a91ac3f920d30f7105fc791b4b836b396487a35cbd9db1fee4"
+  },
+  "stepHi": {
+    "path": "Lean/WalkReview/SupportUpper.lean",
+    "source": "SupportUpper.lean",
+    "decl": "specified_support_involution",
+    "line": 99,
+    "sha256": "06e0a4a6e3d2c99a9887b68073038c155f0edaadda80c7fbbbe8d1ecf4ff5ccd"
+  },
+  "bias": {
+    "path": "Lean/Walks/Tight.lean",
+    "source": "Tight.lean",
+    "decl": "tight_physical",
+    "line": 11,
+    "sha256": "310d7db4864fa49fd91a46efc347a24490158cc0bfad6b91350cd47d3573c136"
+  },
+  "biasHi": {
+    "path": "Lean/Walks/EndToEnd.lean",
+    "source": "EndToEnd.lean",
+    "decl": "walk_physical",
+    "line": 54,
+    "sha256": "54be1c8df2834c1d21f21ccd486dff6dd86c95247ec19349f64ed62b32738a17"
+  },
+  "space": {
+    "path": "Lean/Walks/GraphResult.lean",
+    "source": "GraphResult.lean",
+    "decl": "matched",
+    "line": 26,
+    "sha256": "6738bbcc403e1111809a531a83c22d5a3535679257c2443d15a33126fe7f7771"
+  },
+  "timeLo": {
+    "path": "Lean/Walks/TimedComplete.lean",
+    "source": "TimedComplete.lean",
+    "decl": "finite_budget_physical",
+    "line": 27,
+    "sha256": "d21f3e12ea6a4069b53ba556fccc329809b47a9451f2b2e419281eaa36f0e1fd"
+  },
+  "timeHi": {
+    "path": "Lean/Walks/BridgeWalk.lean",
+    "source": "BridgeWalk.lean",
+    "decl": "trade_walk",
+    "line": 113,
+    "sha256": "8469b2fd05bf8607f6e7e87bb8cd56d0b3a8182867ed5b1c44300ae77ae36933"
+  },
+  "trade": {
+    "path": "Lean/Walks/GraphResult.lean",
+    "source": "GraphResult.lean",
+    "decl": "trade",
+    "line": 11,
+    "sha256": "6738bbcc403e1111809a531a83c22d5a3535679257c2443d15a33126fe7f7771"
+  },
+  "progLo": {
+    "path": "Lean/Walks/ParamWorst.lean",
+    "source": "ParamWorst.lean",
+    "decl": "programmable_worst",
+    "line": 53,
+    "sha256": "ba82c6f33cd4e713680ac0925cbab1475ea705c80dde4ef291dcde4da2d38c25"
+  },
+  "progHi": {
+    "path": "Lean/Walks/ParamWorst.lean",
+    "source": "ParamWorst.lean",
+    "decl": "programmable_upper",
+    "line": 37,
+    "sha256": "ba82c6f33cd4e713680ac0925cbab1475ea705c80dde4ef291dcde4da2d38c25"
+  },
+  "mid": {
+    "path": "Lean/Walks/TreeCompileMidpoint.lean",
+    "source": "TreeCompileMidpoint.lean",
+    "decl": "physical_midpoint",
+    "line": 190,
+    "sha256": "7777a34462a0160b461d823637ff3901d5cc8fb68727b47014bf757a1867e797"
+  },
+  "exact": {
+    "path": "Lean/Walks/TreeCompileMidpoint.lean",
+    "source": "TreeCompileMidpoint.lean",
+    "decl": "power_optimal",
+    "line": 216,
+    "sha256": "7777a34462a0160b461d823637ff3901d5cc8fb68727b47014bf757a1867e797"
+  },
+  "singleHi": {
+    "path": "Lean/Walks/EndToEnd.lean",
+    "source": "EndToEnd.lean",
+    "decl": "weighted_physical",
+    "line": 15,
+    "sha256": "54be1c8df2834c1d21f21ccd486dff6dd86c95247ec19349f64ed62b32738a17"
+  },
+  "singleLo": {
+    "path": "Lean/Walks/PhysicalLower.lean",
+    "source": "PhysicalLower.lean",
+    "decl": "weighted_depth",
+    "line": 47,
+    "sha256": "cad80faf2cec57095669db9c983bbf3e6918a829fb70a3ce5212dd92a947a704"
+  },
+  "singleEx": {
+    "path": "Lean/Walks/PhysicalLower.lean",
+    "source": "PhysicalLower.lean",
+    "decl": "sharp_exact_depth",
+    "line": 77,
+    "sha256": "cad80faf2cec57095669db9c983bbf3e6918a829fb70a3ce5212dd92a947a704"
+  },
+  "pair": {
+    "path": "Lean/Walks/Filter.lean",
+    "source": "Filter.lean",
+    "decl": "paired_filter",
+    "line": 307,
+    "sha256": "fb643c1c723e28ef4f0c848999acf8c3dc27a7950661eb4397e919605690545c"
+  },
+  "balance": {
+    "path": "Lean/Walks/Balance.lean",
+    "source": "Balance.lean",
+    "decl": "equal_mass",
+    "line": 534,
+    "sha256": "c4bb4d3855313f0abf909fbac11fb4184ed51fb73c39bb824df92d5592f6d22f"
+  },
+  "prep": {
+    "path": "Lean/WalkExtra/PreparationBound.lean",
+    "source": "PreparationBound.lean",
+    "decl": "preparation_bound",
+    "line": 27,
+    "sha256": "baf0d43acba0533bc151b56bfbda8454827c3d56ec5a2b85a28c65330ac16989"
+  },
+  "prepGeneral": {
+    "path": "Lean/Preparation.lean",
+    "source": "Preparation.lean",
+    "decl": "finite_preparation",
+    "line": 16,
+    "sha256": "db1832e52f22f3aa64844d8e79c25f650d608e477ac432a26c95e38469be3b20"
+  },
+  "net": {
+    "path": "Lean/Walks/ParamEntropy.lean",
+    "source": "ParamEntropy.lean",
+    "decl": "approximate_dimension",
+    "line": 14,
+    "sha256": "1bcced0dbf1cb72eb55bd9f8f446ce0cedebb0fcf7feaa901b26bdc101a22faa"
+  },
+  "netStatic": {
+    "path": "Lean/Walks/ParamRepeated.lean",
+    "source": "ParamRepeated.lean",
+    "decl": "approximate_static",
+    "line": 36,
+    "sha256": "848b9a81a752f05763de69659e091117e8528262adb48e72e69d0101a89e0505"
+  },
+  "blocks": {
+    "path": "Lean/WalkExtra/Blocks.lean",
+    "source": "Blocks.lean",
+    "decl": "support_split",
+    "line": 212,
+    "sha256": "fa3aa0a2d6bf512c41569859ea24a5cee54829622ef552230c629a164cafb47c"
+  },
+  "power": {
+    "path": "Lean/WalkExtra/Power.lean",
+    "source": "Power.lean",
+    "decl": "persistent",
+    "line": 279,
+    "sha256": "6148656eea3c9420e12063c2391b5a5162ba8a31967f8635ac296ddc8e6e3dd7"
+  },
+  "budget": {
+    "path": "Lean/WalkExtra/Budget.lean",
+    "source": "Budget.lean",
+    "decl": "intermediate",
+    "line": 66,
+    "sha256": "8ecf9b0adfc1e94ff0749322bd14b53348cf8a36eef18469434c6349fa4b6526"
+  },
+  "star": {
+    "path": "Lean/WalkExtra/Star.lean",
+    "source": "Star.lean",
+    "decl": "sharp_star",
+    "line": 10,
+    "sha256": "8b8752fa64f64bad43fb4687ffc1dd94b3ffd30bc727d67a9649f31799fe5dcc"
+  },
+  "starBase": {
+    "path": "Lean/Walks/StarSavings.lean",
+    "source": "StarSavings.lean",
+    "decl": "two_star_physical",
+    "line": 16,
+    "sha256": "28a9f7004966ec0d38f71c8b9a79bdbe8a7a87754a474d27ca1078b59b788bd5"
+  },
+  "starRev": {
+    "path": "Lean/Walks/Horizon.lean",
+    "source": "Horizon.lean",
+    "decl": "star_physical_empty",
+    "line": 324,
+    "sha256": "35efa42dd03fb6032b72221ea18da4d80219c4e1178aa2df54611bef3f37324a"
+  },
+  "rate": {
+    "path": "Lean/WalkReview/Threshold.lean",
+    "source": "Threshold.lean",
+    "decl": "ancilla_iff",
+    "line": 23,
+    "sha256": "ae7aae60b3e785697b7ec33defa034dbca6845b087bee6660d24222191e8f2e2"
+  },
+  "entr": {
+    "path": "Lean/WalkExtra/Entropy.lean",
+    "source": "Entropy.lean",
+    "decl": "physical_inverse_rate",
+    "line": 54,
+    "sha256": "18d5746e85521b00edf7aacc46d24cfd4dbc04d7e70453c5a619d6cf62b4f19b"
+  },
+  "hadamard": {
+    "path": "Lean/WalkExtra/Interactions.lean",
+    "source": "Interactions.lean",
+    "decl": "hadamard",
+    "line": 30,
+    "sha256": "c513128c49419d4da865679fb79484be897ce6a334c577fc81cf15265b6e89c1"
+  },
+  "phasepair": {
+    "path": "Lean/WalkExtra/Interactions.lean",
+    "source": "Interactions.lean",
+    "decl": "phase_pair",
+    "line": 45,
+    "sha256": "c513128c49419d4da865679fb79484be897ce6a334c577fc81cf15265b6e89c1"
+  },
+  "railcz": {
+    "path": "Lean/WalkExtra/Interactions.lean",
+    "source": "Interactions.lean",
+    "decl": "occupied_cz",
+    "line": 53,
+    "sha256": "c513128c49419d4da865679fb79484be897ce6a334c577fc81cf15265b6e89c1"
+  },
+  "full": {
+    "path": "Lean/WalkExtra/Full.lean",
+    "source": "Full.lean",
+    "decl": "lower",
+    "line": 173,
+    "sha256": "edddd8470ae8d5cfcbcc5321e060815710092a59561823d701285686da4d1fa5"
+  },
+  "cross": {
+    "path": "Short/Crossover.lean",
+    "source": "Crossover.lean",
+    "decl": "crossover",
+    "line": 13,
+    "sha256": "96b80a43d216768633fe69bb13832786c616d904d607addfc8c7728853e251bd"
+  },
+  "phases": {
+    "path": "Short/ShortPhase.lean",
+    "source": "ShortPhase.lean",
+    "decl": "uniform_error",
+    "line": 55,
+    "sha256": "b9ccdd45e3031d6b86e713ffe313dfdbc11ba69f31e5d8106ce14885eae025ae"
+  },
+  "short": {
+    "path": "Short/Combined.lean",
+    "source": "Combined.lean",
+    "decl": "full_error",
+    "line": 73,
+    "sha256": "5117b40c751ad99af149620662b495b3ee167600fabc80e26e75e05a195bcd3b"
+  }
+}
