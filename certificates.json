@@ -257,5 +257,12 @@
     "decl": "full_error",
     "line": 73,
     "sha256": "5117b40c751ad99af149620662b495b3ee167600fabc80e26e75e05a195bcd3b"
+  },
+  "spaceHi": {
+    "path": "Lean/Walks/GraphResult.lean",
+    "source": "GraphResult.lean",
+    "decl": "upper",
+    "line": 15,
+    "sha256": "6738bbcc403e1111809a531a83c22d5a3535679257c2443d15a33126fe7f7771"
   }
 }

@@ -7,7 +7,8 @@
     "circuits.csv",
     "mesh.csv",
     "components.csv",
-    "requirements.txt"
+    "requirements.txt",
+    "figure6.py"
   ],
   "files": {
     "Balance.lean": "c4bb4d3855313f0abf909fbac11fb4184ed51fb73c39bb824df92d5592f6d22f",
@@ -19,7 +20,7 @@
     "Dependencies.zip": "e604e04b8d697ce8f153b64be4e79d5003e185dd943f1e7469e096ffa715cd67",
     "EndToEnd.lean": "54be1c8df2834c1d21f21ccd486dff6dd86c95247ec19349f64ed62b32738a17",
     "Entropy.lean": "18d5746e85521b00edf7aacc46d24cfd4dbc04d7e70453c5a619d6cf62b4f19b",
-    "Experiments.zip": "c754ffe80c49ab848029d42b02110eedc8f424e099de82b5cb9dc217ccbc3a32",
+    "Experiments.zip": "63cc277bff38b612d1abaca7b9ef283308e4d3c21099fb68cefbc0b29c234896",
     "Filter.lean": "fb643c1c723e28ef4f0c848999acf8c3dc27a7950661eb4397e919605690545c",
     "Full.lean": "edddd8470ae8d5cfcbcc5321e060815710092a59561823d701285686da4d1fa5",
     "GraphResult.lean": "6738bbcc403e1111809a531a83c22d5a3535679257c2443d15a33126fe7f7771",
@@ -32,7 +33,7 @@
     "Power.lean": "6148656eea3c9420e12063c2391b5a5162ba8a31967f8635ac296ddc8e6e3dd7",
     "Preparation.lean": "db1832e52f22f3aa64844d8e79c25f650d608e477ac432a26c95e38469be3b20",
     "PreparationBound.lean": "baf0d43acba0533bc151b56bfbda8454827c3d56ec5a2b85a28c65330ac16989",
-    "README.md": "ed0b8b6e55380414dbd28b9cd02f4acc699c024ce62585e76ddaa051b09ef042",
+    "README.md": "c775c05d406d78628991ac88196164495a842f9a2caef91a26c923d6b8b74e69",
     "ShiftSupport.lean": "be668f5cab8b84a91ac3f920d30f7105fc791b4b836b396487a35cbd9db1fee4",
     "ShortPhase.lean": "b9ccdd45e3031d6b86e713ffe313dfdbc11ba69f31e5d8106ce14885eae025ae",
     "Star.lean": "8b8752fa64f64bad43fb4687ffc1dd94b3ffd30bc727d67a9649f31799fe5dcc",
@@ -43,40 +44,46 @@
     "TimedComplete.lean": "d21f3e12ea6a4069b53ba556fccc329809b47a9451f2b2e419281eaa36f0e1fd",
     "TreeCompileMidpoint.lean": "7777a34462a0160b461d823637ff3901d5cc8fb68727b47014bf757a1867e797",
     "bench.py": "30185e9d8c8f4e38773ebd15380a4bbc8a511c1ed3f2c6a63d067021f6c7ad78",
-    "certificates.json": "b99e76a1c8f85810cc99d6634cb69e3f791478944d88e2f9cc39eeca2b13d9d1",
+    "certificates.json": "75fbd8390e8a3863d1ba5d13d4dadc8cee6b3fbe4fb5117e43274b4da60313c1",
     "circuits.csv": "82a1ec69da3aa82a860d7423d7d8b7debb0ce504181d4e8a46d32d12f2f7d0df",
     "components.csv": "d5847406b990665ee09c55abbc25bc39846d4ea760e0bece48ea8f8d510ffcee",
     "components.py": "e25b666092644de7f22b0aa8963b3145b5e301e05de80306657cbd9a8180e540",
+    "figure6.py": "315f0bf029fe98d950094c336a07a392272a0c0d3c1025636f5c6ab8ace9c9e1",
     "mesh.csv": "ac7f2ea4ef3cb05502dd3d743eb1833ebbc555fab42f7cdbf4dc89d1ef05913c",
     "mesh.py": "9704fac3f8ad2c1e6be9ad5f0ab3a33d15807801d5956dc88788be16d7a9b9a5",
-    "paper_tables.py": "e57ae13911170250e8f3571084760839be3b6ef21ef69e6028721d63d51b928b",
+    "paper_tables.py": "25493bc41cf806bfbe8df72c4fc3c8f09bb582b2273c2380cf6700d0107c7217",
     "reproduce.py": "ccf6f7bd52a34694481725f37bdfa725a07ffe535a71842741c06870e70c300f",
     "requirements.txt": "e5698b55553133cbcdbcb05c5b953f60c8246df0b65930d95e8ea77112e09e52"
   },
   "numerics": {
     "application.tex": "8e346b9f6f0b91a7e424582487b67e1774ff55f941e02e1d3016932126e38b9e",
-    "figures/cycle.tex": "a16b093fa02437fca7e91028022b7f35c7419425325f67b3979655be3cdb0667",
+    "figures/cycle.tex": "114e985803f385bb84203b285f4b02e78a96e579d350231025c4363ec273dcff",
     "figures/degree.tex": "df34f6e3018325d66f04c2f7efae279d0b1e977d326101cf40aa7d3f3eed4c85",
-    "figures/interference.tex": "d9d4511ab172896012399b1cca14e254ccb8e69ab3d8ba1fb8e42e17acf704d7",
+    "figures/interference.tex": "9e80cfcdf83f1beb430ac3c3cbe296a1490a8db590ffd40c09a1822aeecd8da2",
     "figures/phase-figure.tex": "a8125bc154495b68215021181edc82f5df341787f491edc56d79a8ba15e8de36",
-    "hardware.tex": "cae1ba29b38586c5359227e1b7183469ded7c982ec80bcff79d993f415e92530",
-    "measurements.tex": "55a4d1ba71ad972aef21c6ad919a2b8b1df274fc0bb3ae2d4032ff947da5cfd8",
-    "methods.tex": "2b12ebd1180a04b8888b06628edc450d8b0af20fd3d60c12cd5a5c7984d44a28",
-    "numerics.tex": "eb28f360760d2e9157521351ff90886a97fff65a4f5e7609c2f690aa9ce5a916"
+    "hardware.tex": "33f03b04f4cce2e4a05cc86c53f3c277989e979919ad3349d3dfcdddd0660c95",
+    "measurements.tex": "76efaab676080b128cb1595a67cba4acd436f243d46eb825c2a36f01a927f500",
+    "methods.tex": "242c63461b3946ef424b53c05cb36372d0fafee08e7e1a382cb7cec04ae333ab",
+    "numerics.tex": "a2730851b7e6a29d0537e95314a77163f602a552196b427204c2e256f599443f"
   },
   "statements": {
     "cor:bias": {
       "links": [
-        "bias",
-        "biasHi"
+        "bias"
       ],
-      "sha256": "ea004eea78626d2493e507b488bc4326ee557e2f24e36f1d5a872773746bd775"
+      "sha256": "ae573b52288503b1459324d139361ba96987744cee2243ee16d812f3182d5039"
     },
     "lem:balance": {
       "links": [
         "balance"
       ],
-      "sha256": "194bc2a1ef1a09907a85dc4c5eb8a7bf2e211264b97a9319c7e031974dc4b515"
+      "sha256": "d3daf4583c51022fd42f29668c9404a3d72331ba1d242f157f8acb1b54520b93"
+    },
+    "lem:blocks": {
+      "links": [
+        "blocks"
+      ],
+      "sha256": "db7cdfbc21a54fc32b1b0acc9c1768a7e0882765e5cc3a500d564ce37ba97a64"
     },
     "lem:pair": {
       "links": [
@@ -84,62 +91,101 @@
       ],
       "sha256": "19dd1fdaea1497af66a3d4c6bd59ad81a45cbc221202eb3cb849b5c474ca73be"
     },
+    "lem:powers": {
+      "links": [
+        "power"
+      ],
+      "sha256": "525cad8203edc39665166f6f33872c1304cac66d1cefa1ed4705623a2760def1"
+    },
     "lem:row": {
       "links": [
         "cone"
       ],
       "sha256": "e665b600f8cdf3245563bb72e253246282d1e96d69c147bfd893ea1901bf558f"
     },
+    "lem:star": {
+      "links": [
+        "starBase"
+      ],
+      "sha256": "efb0bd802071bfee5124288e460445cb0352513058e27b4aac0fbc1c66e4186b"
+    },
     "prop:exact": {
       "links": [
-        "mid",
-        "exact"
+        "mid"
       ],
-      "sha256": "4fe4d5b952981b446f9df5caec39bfaca989b7ef57ce8e59b0a770c77b492af7"
+      "sha256": "14f2d90679e15a5f6193dc2863dd04abaf265e5444d9e315a80dae4479696e2e"
+    },
+    "prop:full": {
+      "links": [
+        "full"
+      ],
+      "sha256": "145bb525d3b8ce4d7a3263d05ffbce6ee8886076be66e62493a028f33c823d60"
     },
     "prop:separation": {
       "links": [
-        "prep",
-        "full"
+        "prep"
       ],
-      "sha256": "54508c8099a17157127c9174de31c7e03a0c3bc85d3593ac4b1796a90a396b75"
+      "sha256": "ed587d4c6cadf17ccad8bb1728e176e60270cb8225019dc3dff45794ba518912"
     },
     "th:main": {
       "links": [
-        "singleHi",
-        "singleLo",
-        "singleEx"
+        "singleHi"
       ],
-      "sha256": "8fee239bc487d73745eaade8be536047cfb876660724d150fb6ee03a845faf93"
+      "sha256": "1ce5729e6f89ccb4d6775ed6531643ae82635e19815b91ca8fdef883acec5b5b"
+    },
+    "thm:biasHi": {
+      "links": [
+        "biasHi"
+      ],
+      "sha256": "0cc5acf561e95ae122475594e9d31ee068d92c311e4d6f5b286aa5996cc8e31b"
     },
     "thm:program": {
       "links": [
-        "progLo",
+        "progLo"
+      ],
+      "sha256": "f5e9e1556448348b5001c2067770dd1245044fd126da8c0d0d1626528c386912"
+    },
+    "thm:programHi": {
+      "links": [
         "progHi"
       ],
-      "sha256": "c26d57d5981e47194805385f24ca84bdfdbc24d41886019860513692da401c89"
+      "sha256": "3d56294d8c705a8c29d5cc382a6a2700a0b935206d638a3eefbf11eba7a6916f"
     },
     "thm:space": {
       "links": [
-        "space",
-        "rate"
+        "space"
       ],
-      "sha256": "bc840a8b7a4126b8c7af8afc5d2f8b232f701313d23c2b8f4021ece401378a1a"
+      "sha256": "dd9ab1414c7d22654e6ac94b275d66e7a7955f7d4bfb63f9f51212d262dd3221"
+    },
+    "thm:spaceHi": {
+      "links": [
+        "spaceHi"
+      ],
+      "sha256": "169913aab12a80b048e60e1674df89ab8c758b45b8a366cde3e45819a4a3146a"
     },
     "thm:step": {
       "links": [
-        "stepLo",
+        "stepLo"
+      ],
+      "sha256": "a4797dcf66539d981f887844b50be63174f52078585cd2c19f1656dfce7a5ed9"
+    },
+    "thm:stepHi": {
+      "links": [
         "stepHi"
       ],
-      "sha256": "c174ef130ea5c12b89622b9bbf5b0fb97bc391d6e33c969414a60672d581a761"
+      "sha256": "bf782427befcb4dbe3eceafc533e5f16ce6c7af93845c4ffa2e361bdc15c09be"
     },
     "thm:time": {
       "links": [
-        "timeLo",
-        "timeHi",
-        "trade"
+        "timeLo"
       ],
-      "sha256": "58a2cb293004fd8ab257893560fd02519528d74e6073b30ea25e70d28add156d"
+      "sha256": "6013d6fcd28874efe7f9b973db5225df68bebe8b7a6f16b00ed172bb62d7f1da"
+    },
+    "thm:timeHi": {
+      "links": [
+        "timeHi"
+      ],
+      "sha256": "e9ca2385ac679544c56aebc4b2e4813800a9219d7e011ef8dd80a09eacac776e"
     }
   }
 }
