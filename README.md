@@ -1,6 +1,6 @@
-# Coined quantum walks
+# Depth-Optimal Circuits for Coined Quantum Walks on Arbitrary Graphs
 
-Replication materials for *Depth and Workspace for Coined Quantum Walks*. Each linked Lean declaration is a regular source file at the top level. Dependencies.zip supplies the rest of the Lean project. The main benchmark scripts and CSV files are at the top level. Experiments.zip holds the remaining numerical code, graph inputs, tables and replication instructions. The manuscript is maintained separately in Overleaf.
+This repository contains the Lean proofs and reproducible experiments for the paper. Each linked Lean declaration is a regular source file at the top level. Dependencies.zip supplies the rest of the Lean project. The main benchmark scripts and CSV files are at the top level. Experiments.zip holds the remaining numerical code, graph inputs, tables and replication instructions. The manuscript is maintained separately in Overleaf.
 
 ## Reproduce Figure 6 and Tables III and V
 
